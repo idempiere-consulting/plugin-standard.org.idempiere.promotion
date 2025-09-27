@@ -3,10 +3,10 @@ Bundle-Category: idempiere-plugin
 Bundle-ManifestVersion: 2
 Bundle-Name: Promotions for iDempiere
 Bundle-SymbolicName: org.idempiere.promotion
-Bundle-Version: 2.0.0.qualifier
+Bundle-Version: 13.0.0.qualifier
 Export-Package: org.idempiere.model
 Automatic-Module-Name: org.idempiere.promotion
-Bundle-RequiredExecutionEnvironment: JavaSE-11
+Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
 Require-Bundle: org.adempiere.base,
  org.adempiere.plugin.utils
